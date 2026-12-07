@@ -132,3 +132,4 @@ export default function StrengthChecker({ password, onChangePassword, onClear })
     </section>
   );
 }
+

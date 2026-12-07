@@ -96,6 +96,7 @@
 }
 
 @media (max-width: 920px) {
+
   .dashboard-grid,
   .vault-layout {
     grid-template-columns: 1fr;
@@ -289,6 +290,7 @@ textarea:focus {
 .tone-neutral {
   color: var(--text-muted);
 }
+
 .meter-fill.tone-neutral {
   background: var(--border-strong);
 }
@@ -296,6 +298,7 @@ textarea:focus {
 .tone-danger {
   color: var(--danger);
 }
+
 .meter-fill.tone-danger {
   background: var(--danger);
 }
@@ -303,6 +306,7 @@ textarea:focus {
 .tone-weak {
   color: var(--orange);
 }
+
 .meter-fill.tone-weak {
   background: var(--orange);
 }
@@ -310,6 +314,7 @@ textarea:focus {
 .tone-medium {
   color: var(--amber);
 }
+
 .meter-fill.tone-medium {
   background: var(--amber);
 }
@@ -317,6 +322,7 @@ textarea:focus {
 .tone-good {
   color: #38bdf8;
 }
+
 .meter-fill.tone-good {
   background: #38bdf8;
 }
@@ -324,6 +330,7 @@ textarea:focus {
 .tone-strong {
   color: var(--emerald);
 }
+
 .meter-fill.tone-strong {
   background: var(--emerald);
 }
